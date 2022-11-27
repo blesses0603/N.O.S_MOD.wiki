@@ -1,2 +1,3 @@
-Welcome to the N.O.S_MOD wiki!
-
+[[icon.png]]
+歡迎來到櫻花星辰（N.o.s_Mod）Wiki
+目前版本:Beta Ver. 1.0.0
